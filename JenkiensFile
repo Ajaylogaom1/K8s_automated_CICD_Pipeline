@@ -161,7 +161,7 @@ pipeline {
 
                 sleep 5
 
-                echo "Port forwarding started"
+                
               '''
              }
            }
